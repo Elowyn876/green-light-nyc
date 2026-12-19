@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Places | Green Light NYC</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <header>
+    <p class="logo">Green Light NYC</p>
+    <nav>
+      <ul>
+        <li><a href="index.html">Places</a></li>
+        <li><a href="food.html">Food</a></li>
+        <li><a href="gifts.html">Gifts</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div>
+        <h1>My NYC Guide</h1>
+        <p>Hi! This is my small guide to New York City. Here are the places, food and gifts I would recommend to a friend visiting for the first time.</p>
+      </div>
+      <img src="images/hero-skyline.jpg"
+           srcset="images/hero-skyline.jpg 1x, images/hero-skyline@2x.jpg 2x"
+           width="1200" height="480"
+           alt="The Lower Manhattan skyline at sunset, seen from a rooftop covered in graffiti">
+    </section>
+
+    <section>
+      <h2>Places to Visit</h2>
+      <div class="cards">
+
+        <article class="card" id="central-park">
+          <img id="park-img"
+               src="images/central-park-summer.jpg"
+               srcset="images/central-park-summer.jpg 1x, images/central-park-summer@2x.jpg 2x"
+               width="600" height="400"
+               alt="Bethesda Fountain in Central Park in summer, with people rowing boats on the lake behind it">
+          <h3>Central Park</h3>
+          <p id="park-text">In summer, Central Park is perfect for a picnic, a walk or a boat ride on the lake. It is the best place to relax in the city.</p>
+
+          <button id="season-btn">Show winter</button>
+        </article>
+
+        <article class="card" id="soho">
+          <img src="images/soho.jpg"
+               srcset="images/soho.jpg 1x, images/soho@2x.jpg 2x"
+               width="600" height="400"
+               alt="A sunny SoHo street lined with old cast-iron buildings and fire escapes, with people crossing the road">
+          <h3>SoHo</h3>
+          <p>SoHo has beautiful old buildings, cobblestone streets and lots of cute shops and cafés. It is a great place to walk around and shop.</p>
+        </article>
+
+        <article class="card" id="broadway">
+          <img src="images/broadway.jpg"
+               srcset="images/broadway.jpg 1x, images/broadway@2x.jpg 2x"
+               width="600" height="400"
+               alt="The glowing neon marquee of Radio City Music Hall on a rainy day in Midtown">
+          <h3>Broadway</h3>
+          <p>Watching a Broadway show is a must in New York. The theaters near Times Square light up every night, and the shows are amazing.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="video">
+      <h2>The NYC Skyline</h2>
+      <p>A short video of the Manhattan skyline from the water. (No sound.)</p>
+      <video controls muted width="1280" height="720">
+        <source src="media/nyc-tour.mp4" type="video/mp4">
+        Your browser does not support video.
+      </video>
+      <p>Video from Pexels by <a href="https://www.pexels.com/@tom-films-3712618/">Tom Films</a>.</p>
+    </section>
